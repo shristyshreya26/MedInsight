@@ -1,0 +1,16 @@
+Sample Medical Report
+Patient Name: John Doe
+Date: 2026-06-10
+Hemoglobin: 11.8 gldL
+WBC: 8500 /uL
+RBC: 4.2 millionluL
+Platelets: 180000 /uL
+Reference Range:
+Hemoglobin: 13.0
+17.0
+WBC: 4000
+11000
+RBC: 4.5
+5.9
+Platelets: 150000
+450000
