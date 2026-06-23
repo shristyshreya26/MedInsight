@@ -8,6 +8,25 @@ The goal of MedInsight is to bridge the gap between complex medical reports and 
 
 ---
 
+## 📸 Application Preview
+
+### Home Page
+![Home Page](assets/screenshots/homepage.png)
+
+### Medical Parameter Extraction
+![Extraction](assets/screenshots/extraction.png)
+
+### Health Risk Prediction and AI Health Summary
+![Risk Prediction](assets/screenshots/risk_prediction_summary.png)
+
+### Trend Analysis
+![Trend Analysis](assets/screenshots/trend_analysis.png)
+
+### Patient History
+![Patient History](assets/screenshots/patient_history.png)
+
+---
+
 ## Features
 
 ### 📄 Multi-Report Support
